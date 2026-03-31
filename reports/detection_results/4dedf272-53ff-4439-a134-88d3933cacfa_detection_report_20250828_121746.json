@@ -1,0 +1,10 @@
+{
+  "input_video": "C:\\Users\\26274\\Desktop\\21zjh\\code\\shoplifting\\Shoplifting-Detection-using-yolov8-main\\media\\uploads\\cd3bf83c-c50b-4951-b1bb-93e0defd1150\\4dedf272-53ff-4439-a134-88d3933cacfa.mp4",
+  "total_frames": 340,
+  "processed_frames": 340,
+  "frame_interval": 10,
+  "shoplifting_frames_count": 0,
+  "shoplifting_frames": [],
+  "saved_files": [],
+  "timestamp": "20250828_121746"
+}

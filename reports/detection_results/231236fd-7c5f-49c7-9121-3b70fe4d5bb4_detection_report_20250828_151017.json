@@ -1,0 +1,174 @@
+{
+  "input_video": "C:\\Users\\26274\\Desktop\\21zjh\\code\\shoplifting\\Shoplifting-Detection-using-yolov8-main\\media\\uploads\\719c33b6-9f55-43c4-b7b5-9efb68804c07\\231236fd-7c5f-49c7-9121-3b70fe4d5bb4.mp4",
+  "total_frames": 340,
+  "processed_frames": 340,
+  "frame_interval": 10,
+  "shoplifting_frames_count": 6,
+  "shoplifting_frames": [
+    {
+      "frame_number": 100,
+      "timestamp": 3.3333333333333335,
+      "detection_info": {
+        "has_shoplifting": true,
+        "status": "Shoplifting",
+        "detections": [
+          {
+            "class": 1,
+            "confidence": 0.7434152364730835,
+            "bbox": [
+              122,
+              85,
+              216,
+              280
+            ],
+            "size": [
+              94,
+              195
+            ]
+          }
+        ],
+        "detection_count": 1
+      },
+      "saved_file": "C:\\Users\\26274\\AppData\\Local\\Temp\\shoplifting_video_detection_am5fnm9o\\231236fd-7c5f-49c7-9121-3b70fe4d5bb4_frame_000100_shoplifting_20250828_151017.jpg"
+    },
+    {
+      "frame_number": 160,
+      "timestamp": 5.333333333333333,
+      "detection_info": {
+        "has_shoplifting": true,
+        "status": "Shoplifting",
+        "detections": [
+          {
+            "class": 1,
+            "confidence": 0.5272017121315002,
+            "bbox": [
+              135,
+              85,
+              218,
+              280
+            ],
+            "size": [
+              83,
+              195
+            ]
+          }
+        ],
+        "detection_count": 1
+      },
+      "saved_file": "C:\\Users\\26274\\AppData\\Local\\Temp\\shoplifting_video_detection_am5fnm9o\\231236fd-7c5f-49c7-9121-3b70fe4d5bb4_frame_000160_shoplifting_20250828_151017.jpg"
+    },
+    {
+      "frame_number": 240,
+      "timestamp": 8.0,
+      "detection_info": {
+        "has_shoplifting": true,
+        "status": "Shoplifting",
+        "detections": [
+          {
+            "class": 1,
+            "confidence": 0.6042789816856384,
+            "bbox": [
+              141,
+              87,
+              208,
+              280
+            ],
+            "size": [
+              67,
+              193
+            ]
+          }
+        ],
+        "detection_count": 1
+      },
+      "saved_file": "C:\\Users\\26274\\AppData\\Local\\Temp\\shoplifting_video_detection_am5fnm9o\\231236fd-7c5f-49c7-9121-3b70fe4d5bb4_frame_000240_shoplifting_20250828_151017.jpg"
+    },
+    {
+      "frame_number": 250,
+      "timestamp": 8.333333333333334,
+      "detection_info": {
+        "has_shoplifting": true,
+        "status": "Shoplifting",
+        "detections": [
+          {
+            "class": 1,
+            "confidence": 0.5224745869636536,
+            "bbox": [
+              140,
+              87,
+              214,
+              280
+            ],
+            "size": [
+              74,
+              193
+            ]
+          }
+        ],
+        "detection_count": 1
+      },
+      "saved_file": "C:\\Users\\26274\\AppData\\Local\\Temp\\shoplifting_video_detection_am5fnm9o\\231236fd-7c5f-49c7-9121-3b70fe4d5bb4_frame_000250_shoplifting_20250828_151017.jpg"
+    },
+    {
+      "frame_number": 260,
+      "timestamp": 8.666666666666666,
+      "detection_info": {
+        "has_shoplifting": true,
+        "status": "Shoplifting",
+        "detections": [
+          {
+            "class": 1,
+            "confidence": 0.5608586668968201,
+            "bbox": [
+              136,
+              86,
+              225,
+              280
+            ],
+            "size": [
+              89,
+              194
+            ]
+          }
+        ],
+        "detection_count": 1
+      },
+      "saved_file": "C:\\Users\\26274\\AppData\\Local\\Temp\\shoplifting_video_detection_am5fnm9o\\231236fd-7c5f-49c7-9121-3b70fe4d5bb4_frame_000260_shoplifting_20250828_151017.jpg"
+    },
+    {
+      "frame_number": 270,
+      "timestamp": 9.0,
+      "detection_info": {
+        "has_shoplifting": true,
+        "status": "Shoplifting",
+        "detections": [
+          {
+            "class": 1,
+            "confidence": 0.5435203909873962,
+            "bbox": [
+              134,
+              85,
+              227,
+              280
+            ],
+            "size": [
+              93,
+              195
+            ]
+          }
+        ],
+        "detection_count": 1
+      },
+      "saved_file": "C:\\Users\\26274\\AppData\\Local\\Temp\\shoplifting_video_detection_am5fnm9o\\231236fd-7c5f-49c7-9121-3b70fe4d5bb4_frame_000270_shoplifting_20250828_151017.jpg"
+    }
+  ],
+  "saved_files": [
+    "C:\\Users\\26274\\AppData\\Local\\Temp\\shoplifting_video_detection_am5fnm9o\\231236fd-7c5f-49c7-9121-3b70fe4d5bb4_frame_000100_shoplifting_20250828_151017.jpg",
+    "C:\\Users\\26274\\AppData\\Local\\Temp\\shoplifting_video_detection_am5fnm9o\\231236fd-7c5f-49c7-9121-3b70fe4d5bb4_frame_000160_shoplifting_20250828_151017.jpg",
+    "C:\\Users\\26274\\AppData\\Local\\Temp\\shoplifting_video_detection_am5fnm9o\\231236fd-7c5f-49c7-9121-3b70fe4d5bb4_frame_000240_shoplifting_20250828_151017.jpg",
+    "C:\\Users\\26274\\AppData\\Local\\Temp\\shoplifting_video_detection_am5fnm9o\\231236fd-7c5f-49c7-9121-3b70fe4d5bb4_frame_000250_shoplifting_20250828_151017.jpg",
+    "C:\\Users\\26274\\AppData\\Local\\Temp\\shoplifting_video_detection_am5fnm9o\\231236fd-7c5f-49c7-9121-3b70fe4d5bb4_frame_000260_shoplifting_20250828_151017.jpg",
+    "C:\\Users\\26274\\AppData\\Local\\Temp\\shoplifting_video_detection_am5fnm9o\\231236fd-7c5f-49c7-9121-3b70fe4d5bb4_frame_000270_shoplifting_20250828_151017.jpg"
+  ],
+  "timestamp": "20250828_151017"
+}

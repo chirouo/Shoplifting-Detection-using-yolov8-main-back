@@ -1,0 +1,39 @@
+# AI和计算机视觉依赖
+ultralytics==8.0.136
+numpy==1.24.3
+imutils==0.5.4
+opencv-python==4.8.0.74
+
+# Django和Web框架依赖
+Django==4.2.7
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+django-filter==23.3
+djangorestframework-simplejwt==5.3.0
+Pillow==10.1.0
+
+# 数据库
+mysqlclient==2.2.0
+
+# 异步任务处理
+celery==5.3.4
+redis==5.0.1
+
+# 工具库
+python-dotenv==1.0.0
+requests==2.31.0
+python-multipart==0.0.6
+
+# 开发和工具依赖
+django-extensions==3.2.3
+ipython==8.17.2
+django-debug-toolbar==4.2.0
+
+# 生产环境依赖
+gunicorn==21.2.0
+whitenoise==6.6.0
+
+# 测试依赖
+pytest==7.4.3
+pytest-django==4.7.0
+

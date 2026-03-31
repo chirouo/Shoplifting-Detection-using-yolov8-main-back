@@ -1,0 +1,394 @@
+/* 全局样式重置 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 基础样式 */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 布局容器 */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 头部样式 */
+.app-header {
+  background-color: #34495e;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: relative;
+  z-index: 1000;
+}
+
+.app-header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-info span {
+  color: #ecf0f1;
+}
+
+/* 主体布局 */
+.app-main {
+  display: flex;
+  flex: 1;
+  min-height: calc(100vh - 60px);
+}
+
+/* 侧边栏样式 */
+.app-sidebar {
+  width: 240px;
+  background-color: #2c3e50;
+  flex-shrink: 0;
+  overflow-y: auto;
+}
+
+.sidebar-menu {
+  padding-top: 20px;
+}
+
+.sidebar-menu .el-menu-item {
+  color: #ecf0f1 !important;
+  background-color: transparent !important;
+  border-right: none !important;
+}
+
+.sidebar-menu .el-menu-item:hover,
+.sidebar-menu .el-menu-item.is-active {
+  background-color: #34495e !important;
+  color: white !important;
+}
+
+/* 内容区域 */
+.app-content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  background-color: #f0f2f5;
+}
+
+/* 页面标题 */
+.page-title {
+  color: #34495e;
+  margin-top: 0;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 15px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* 卡片样式 */
+.content-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.content-card .el-card__body {
+  padding: 20px;
+}
+
+/* 按钮样式 */
+.btn-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* 状态标签样式 */
+.status-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+  text-align: center;
+  min-width: 60px;
+}
+
+.status-pending { 
+  background-color: #f39c12; 
+  color: white; 
+}
+
+.status-processing { 
+  background-color: #3498db; 
+  color: white; 
+}
+
+.status-completed { 
+  background-color: #2ecc71; 
+  color: white; 
+}
+
+.status-failed { 
+  background-color: #e74c3c; 
+  color: white; 
+}
+
+.status-unprocessed { 
+  background-color: #f1c40f; 
+  color: #333; 
+}
+
+.status-confirmed { 
+  background-color: #2ecc71; 
+  color: white; 
+}
+
+.status-false-alarm { 
+  background-color: #bdc3c7; 
+  color: #333; 
+}
+
+/* 文件上传区域 */
+.upload-area {
+  border: 2px dashed #bdc3c7;
+  border-radius: 10px;
+  padding: 50px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: #fafafa;
+}
+
+.upload-area:hover {
+  background-color: #ecf0f1;
+  border-color: #3498db;
+}
+
+.upload-area.dragover {
+  background-color: #e8f4fd;
+  border-color: #3498db;
+}
+
+.upload-icon {
+  font-size: 3rem;
+  color: #bdc3c7;
+  margin-bottom: 10px;
+}
+
+.upload-text {
+  font-size: 1.1rem;
+  color: #7f8c8d;
+  margin: 0;
+}
+
+.upload-hint {
+  font-size: 0.9rem;
+  color: #95a5a6;
+  margin-top: 5px;
+}
+
+/* 进度条样式 */
+.custom-progress {
+  margin-top: 20px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.progress-text {
+  font-size: 14px;
+  color: #666;
+}
+
+.progress-percentage {
+  font-size: 14px;
+  color: #3498db;
+  font-weight: bold;
+}
+
+/* 表格样式 */
+.data-table {
+  margin-top: 20px;
+}
+
+.data-table .el-table th {
+  background-color: #f5f7f9;
+  color: #333;
+  font-weight: 600;
+}
+
+.data-table .el-table--striped .el-table__row.el-table__row--striped td {
+  background-color: #fafafa;
+}
+
+/* 页面头部操作区 */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.filter-section {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filter-section .el-input,
+.filter-section .el-select {
+  min-width: 150px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .app-main {
+    flex-direction: column;
+  }
+  
+  .app-sidebar {
+    width: 100%;
+    order: 2;
+  }
+  
+  .app-content {
+    order: 1;
+    padding: 15px;
+  }
+  
+  .page-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .filter-section {
+    flex-direction: column;
+  }
+  
+  .filter-section .el-input,
+  .filter-section .el-select {
+    width: 100%;
+  }
+}
+
+/* Element Plus 自定义样式 */
+.el-menu--vertical {
+  border-right: none;
+}
+
+.el-dialog__header {
+  padding: 20px 20px 10px;
+  border-bottom: 1px solid #ebeef5;
+}
+
+.el-dialog__body {
+  padding: 20px;
+}
+
+.el-dialog__footer {
+  padding: 10px 20px 20px;
+  border-top: 1px solid #ebeef5;
+}
+
+/* 加载动画 */
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  flex-direction: column;
+}
+
+.loading-text {
+  margin-top: 15px;
+  color: #666;
+  font-size: 14px;
+}
+
+/* 空状态 */
+.empty-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  color: #909399;
+}
+
+.empty-icon {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.empty-text {
+  font-size: 16px;
+  color: #666;
+}
+
+/* 工具提示 */
+.tooltip-content {
+  max-width: 300px;
+  line-height: 1.6;
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* 打印样式 */
+@media print {
+  .app-sidebar,
+  .page-header,
+  .el-button {
+    display: none !important;
+  }
+  
+  .app-content {
+    padding: 0;
+  }
+  
+  .content-card {
+    box-shadow: none;
+    border: 1px solid #ddd;
+  }
+}

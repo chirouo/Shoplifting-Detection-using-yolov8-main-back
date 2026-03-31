@@ -1,0 +1,35 @@
+# YOLOv8 盗窃行为检测模型训练依赖
+
+# 核心AI和计算机视觉库
+ultralytics>=8.0.0
+torch>=1.13.0
+torchvision>=0.14.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# 数据处理和分析
+pandas>=2.0.0
+pyyaml>=6.0
+
+# 可视化和绘图
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# 图像处理
+imutils>=0.5.4
+
+# 开发工具
+ipython>=8.0.0
+jupyter>=1.0.0
+
+# 可选：GPU加速（如果使用NVIDIA GPU）
+# torch-cuda>=1.13.0
+
+# 可选：模型优化
+# onnx>=1.14.0
+# onnxruntime>=1.15.0
+# tensorrt>=8.6.0
+
+# 可选：数据标注工具依赖（通常Python自带）
+# tkinter

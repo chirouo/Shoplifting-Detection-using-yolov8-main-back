@@ -1,0 +1,20 @@
+{
+  "Training Report": {
+    "Training Time": "2025-08-28 17:34:53",
+    "Training Epochs": 100,
+    "Final Metrics": {
+      "mAP50": 0.8333,
+      "mAP50-95": 0.6792,
+      "Precision": 0.7938,
+      "Recall": 0.7681,
+      "F1-Score": 0.7807
+    },
+    "Training Configuration": {
+      "Model": "YOLOv8n",
+      "Image Size": "640x640",
+      "Batch Size": 16,
+      "Learning Rate": "0.01",
+      "Optimizer": "Adam"
+    }
+  }
+}
